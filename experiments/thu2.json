@@ -1,0 +1,12 @@
+{
+  "note": "Giảm ảnh mô phỏng từ 200 xuống 100 để xem AP50 person có bớt giảm so với thu1 không.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,12 @@
+{
+  "note": "Từ thu2, tăng imgsz lên 640 để phát hiện tốt hơn các vật nhỏ ở xa.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 640,
+  "freeze": 10
+}

@@ -1,0 +1,12 @@
+{
+  "note": "Từ thu2, lặp ảnh thật 3 lần để tăng tỉ lệ ảnh thật và cải thiện person.",
+  "real": 3,
+  "synth": {
+    "count": 100
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
